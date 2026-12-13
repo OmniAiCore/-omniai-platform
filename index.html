@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1425">
+  <meta name="description" content="OmniAI — mai multe inteligențe, un singur scop: o lume mai bună.">
+  <title>OmniAI — Intelligence United for Humanity</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="OmniAI home">
+        <span class="brand-mark">Ω</span>
+        <span><strong>OmniAI</strong><small>INTELLIGENCE UNITED FOR HUMANITY</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="status"><i></i><span data-i18n="demo">MOD DEMO</span></span>
+        <button id="languageToggle" class="language-button" type="button" aria-label="Change language">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow" data-i18n="eyebrow">UN SINGUR LOC. MAI MULTE PERSPECTIVE.</div>
+        <h1 data-i18n="headline">Inteligența artificială,<br><span>unită pentru oameni.</span></h1>
+        <p data-i18n="intro">Explorează ideea OmniAI: modele AI diferite care colaborează pentru a oferi perspective mai bune.</p>
+      </section>
+
+      <nav class="tabs" aria-label="Main navigation">
+        <button class="tab active" data-tab="chat" type="button"><span>✦</span><span data-i18n="chatTab">Omni Chat</span></button>
+        <button class="tab" data-tab="council" type="button"><span>◎</span><span data-i18n="councilTab">Omni Council</span></button>
+        <button class="tab" data-tab="about" type="button"><span>◈</span><span data-i18n="missionTab">Misiune</span></button>
+      </nav>
+
+      <section id="chatPanel" class="panel">
+        <div class="panel-heading">
+          <div><span class="kicker" data-i18n="workspace">SPAȚIUL TĂU DE LUCRU</span><h2 data-i18n="chatTitle">Conversație nouă</h2></div>
+          <span class="demo-pill" data-i18n="simulated">RĂSPUNS SIMULAT</span>
+        </div>
+        <label class="field-label" for="modelSelect" data-i18n="chooseModel">Alege un profil AI</label>
+        <select id="modelSelect">
+          <option value="OmniAI Auto">OmniAI Auto</option>
+          <option value="ChatGPT">ChatGPT</option>
+          <option value="Gemini">Gemini</option>
+          <option value="Claude">Claude</option>
+          <option value="Perplexity">Perplexity</option>
+        </select>
+        <div id="chatMessages" class="messages" aria-live="polite">
+          <div class="welcome-message"><div class="bot-avatar">Ω</div><div><strong data-i18n="welcomeTitle">Bun venit la OmniAI</strong><p data-i18n="welcomeText">Scrie o întrebare pentru a testa interfața. În această versiune, răspunsul este demonstrativ; nu este generat de un model AI conectat.</p></div></div>
+        </div>
+        <form id="chatForm" class="composer">
+          <textarea id="promptInput" rows="2" maxlength="2000" data-i18n-placeholder="promptPlaceholder" placeholder="Scrie întrebarea ta aici..." required></textarea>
+          <button class="send-button" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="fine-print" data-i18n="privacyNote">Nu introduce date personale sau informații confidențiale în acest prototip.</p>
+      </section>
+
+      <section id="councilPanel" class="panel hidden">
+        <div class="panel-heading"><div><span class="kicker">OMNIAI COUNCIL</span><h2 data-i18n="councilTitle">Mai multe perspective. O concluzie.</h2></div><span class="demo-pill" data-i18n="concept">CONCEPT DEMO</span></div>
+        <p class="section-copy" data-i18n="councilCopy">În versiunea completă, întrebarea va fi trimisă către mai multe modele conectate. Apoi vom compara răspunsurile și vom evidenția acordurile și diferențele.</p>
+        <div class="council-grid">
+          <article class="ai-card"><span class="ai-symbol blue">A</span><strong>AI Perspective 1</strong><small data-i18n="analysis">Analiză independentă</small></article>
+          <article class="ai-card"><span class="ai-symbol violet">B</span><strong>AI Perspective 2</strong><small data-i18n="reasoning">Raționament alternativ</small></article>
+          <article class="ai-card"><span class="ai-symbol green">C</span><strong>AI Perspective 3</strong><small data-i18n="verification">Verificare și critică</small></article>
+        </div>
+        <div class="principle-box"><strong data-i18n="councilRuleTitle">Regula Consiliului</strong><p data-i18n="councilRule">Nu vom prezenta un consens artificial. Dezacordurile, incertitudinile și sursele trebuie să rămână vizibile.</p></div>
+      </section>
+
+      <section id="aboutPanel" class="panel hidden">
+        <div class="panel-heading"><div><span class="kicker" data-i18n="founding">CARTA FONDATOARE</span><h2 data-i18n="missionTitle">Tehnologie în slujba omenirii.</h2></div></div>
+        <p class="section-copy" data-i18n="missionCopy">OmniAI este o inițiativă deschisă și independentă, care urmărește să aducă tehnologii AI diferite într-un spațiu comun, pentru a ajuta oamenii.</p>
+        <div class="values">
+          <div><b>01</b><span data-i18n="value1">Acces esențial gratuit</span></div>
+          <div><b>02</b><span data-i18n="value2">Transparență și verificare</span></div>
+          <div><b>03</b><span data-i18n="value3">Respectarea vieții private</span></div>
+          <div><b>04</b><span data-i18n="value4">Control și responsabilitate umană</span></div>
+          <div><b>05</b><span data-i18n="value5">Colaborare deschisă</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© <span id="year"></span> OmniAI · Core 0.1</span><span data-i18n="footer">Un proiect în construcție, pentru oameni.</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
